@@ -227,6 +227,20 @@ blockquote p:last-child {
   }
 }
 
+.affiliation-logos {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(6px, 2vw, 28px);
+  margin-top: 1.5rem;
+}
+
+.affiliation-logos img {
+  display: block;
+  width: 100%;
+  height: clamp(44px, 8vw, 90px);
+  object-fit: contain;
+}
+
 .section-heading h1 {
   margin: 0 0 10px 0;
 }
